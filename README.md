@@ -5,7 +5,7 @@
 
 Building, learning, and exploring technology through practical projects.
 
-[Portfolio](https://sakthisundar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sakthi-sundarv/) · [GitHub](https://github.com/SAKTHISUNDARV)
+[Portfolio](https://sakthisundarv.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sakthi-sundarv/) · [GitHub](https://github.com/SAKTHISUNDARV)
 
 ---
 
